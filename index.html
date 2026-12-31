@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI Partners Home</title>
-<meta name="claude:search" content="A one-page guide to three AI Partners for student and nonprofit project teams: Needs Specification, Solution Alternatives and Teamwork. It shows how they fit together, which one to use now, what each gives you and how long it takes, and links to a short video of one in use. Navy, rust and white, set in Palatino.">
+<meta name="claude:search" content="A one-page guide to three AI Partners for student and nonprofit project teams: Needs Specification, Solution Alternatives and Teamwork. It shows how they fit together, which one to use now, what each gives you and how long it takes, and links to a short video of one in use and a longer guide. Navy, rust and white, set in Palatino.">
 <meta name="description" content="Three free AI Partners for student and nonprofit project teams. See how they fit together and which one to use now.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; form-action 'none'">
 <style>
@@ -31,6 +31,8 @@ header a:focus-visible{outline-color:#fff}
 .still img{display:block;width:100%;height:auto}
 .still svg{position:absolute;inset:0;margin:auto;width:68px;height:68px}
 .watch{display:inline-block;margin:0;padding:12px 22px}
+.guide{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center;border:2px solid var(--navy);border-radius:8px;padding:20px 22px;margin:20px 0 0}
+.guide h2{margin:0 0 8px}.guide p:last-child{margin:0}.guide .note{color:var(--quiet);font-size:15px}.guide .btn{margin:0;padding:12px 22px}
 .fit{display:grid;grid-template-columns:minmax(0,1fr) 110px minmax(0,1fr);gap:18px 0;margin:0 0 16px}
 .fit a{display:block;text-align:center;text-decoration:none;color:var(--ink);padding:22px 16px;border:2px solid var(--navy);border-radius:8px;background:var(--tint)}
 .fit a:hover b{text-decoration:underline}
@@ -47,7 +49,7 @@ td a{display:inline-block;font-weight:bold}
 .btn{margin-top:auto;background:var(--btn);color:#fff;text-decoration:none;text-align:center;font-weight:bold;border-radius:6px;padding:12px 14px}
 .btn:hover{text-decoration:underline}
 footer{border-top:1px solid var(--soft);color:var(--quiet);font-size:15px;padding:18px 0 30px}
-@media(max-width:700px){.video{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px}}
+@media(max-width:700px){.guide{grid-template-columns:minmax(0,1fr)}.video{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px}}
 @media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){header{padding:30px 0 28px}.fit{grid-template-columns:minmax(0,1fr);gap:12px}.then i{transform:rotate(90deg)}th,td{padding-right:10px}}
 @media print{header{background:none;color:#000}.btn{border:1px solid;color:#000;background:none}}
@@ -67,6 +69,13 @@ footer{border-top:1px solid var(--soft);color:var(--quiet);font-size:15px;paddin
 <div><h2 id="see">See how an AI Partner works (4:41)</h2>
 <p>Watch Jim Mitchell use Needs Specification on a park that floods, from the first question to the finished draft. The other two Partners work in the same two steps.</p>
 <p><a class="btn watch" href="https://www.youtube.com/watch?v=RYF11G_zzsg">Watch on YouTube</a></p></div>
+</section>
+
+<section class="guide" aria-labelledby="more">
+<div><h2 id="more">Want to know more first?</h2>
+<p>The guide to the AI Partners explains what each one does, when to use it and when not to, how long it takes, and what has been tested so far. It also answers common questions.</p>
+<p class="note">The guide is a website drawn from a Gemini Notebook, and Gemini wrote it from the text of these pages. If it differs from a Partner's page, go by the page.</p></div>
+<a class="btn" href="guide/">Read the guide</a>
 </section>
 
 <h2>How they fit together</h2>
@@ -122,6 +131,6 @@ footer{border-top:1px solid var(--soft);color:var(--quiet);font-size:15px;paddin
 <h2>Choosing an AI tool?</h2>
 <p>The <a href="https://aengineerdu.github.io/AI-Tools-Survey/tool-choice-partner/">Tool Choice Partner</a> suggests up to three, in about two minutes. The link takes you to AI Tools and Use, a separate site by Jim Mitchell.</p>
 </div></main>
-<footer><div class="w"><a href="feedback/">Give feedback</a> &middot; AI Partners Home &middot; AH01b &middot; 2026-12-29 &middot; By Jim Mitchell, built with Claude &middot; <a href="https://aengineerdu.github.io/AI-Tools-Survey/">AI Tools and Use</a> &middot; <a href="https://www.jemhelp.net/">www.jemhelp.net</a></div></footer>
+<footer><div class="w"><a href="feedback/">Give feedback</a> &middot; AI Partners Home &middot; AH01c &middot; 2026-12-31 &middot; By Jim Mitchell, built with Claude &middot; <a href="https://aengineerdu.github.io/AI-Tools-Survey/">AI Tools and Use</a> &middot; <a href="https://www.jemhelp.net/">www.jemhelp.net</a></div></footer>
 </body>
 </html>
